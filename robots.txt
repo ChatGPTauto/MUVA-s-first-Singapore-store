@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chatgptauto.github.io/MUVA-s-first-Singapore-store/sitemap.xml
